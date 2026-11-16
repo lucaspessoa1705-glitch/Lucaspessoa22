@@ -5,7 +5,7 @@
 - 🏛 **Faculdade:** Universidade Presbiteriana Mackenzie
 - 🎓 **Curso:** Análise e Desenvolvimento de Sistemas (ADS) – Cursando
 - 🚀 **Foco atual:** HTML5, CSS3, JavaScript, Python, IA, Automação com IA e Agentes de IA
-- 🛠️ **Ferramentas:** VS Code, Git, GitHub, Claude, Gemini
+- 🛠️ **Ferramentas:** VS Code, Git, GitHub, Claude, Gemini, n8n
 - 🎯 **Objetivo:** Evoluir diariamente como dev e colaborar em projetos que me desafiem a aprender mais.
 
 ---
